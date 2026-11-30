@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Two-Dimensional Jacobian Co
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 0
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/two-dimensional-jacobian-conjecture-in-characteristic-ze/#step-pm-095-frontier"
@@ -29,6 +29,10 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Requires
 
 - [[programs/two-dimensional-jacobian-conjecture-in-characteristic-ze/pm-095-formalize|Formalize Two-Dimensional Jacobian Conjecture in Characteristic Zero in Lean 4]]
+
+### Unlocks
+
+- [[programs/two-dimensional-jacobian-conjecture-in-characteristic-ze/frt_a1491189a6b6|Push the frontier: Two-Dimensional Jacobian Conjecture in Characteristic Zero]]
 
 <!-- agihome:end -->
 

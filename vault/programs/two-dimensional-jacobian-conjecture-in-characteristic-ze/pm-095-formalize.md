@@ -6,7 +6,7 @@ title: "Formalize Two-Dimensional Jacobian Conjecture in Characteristic Zero in 
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/two-dimensional-jacobian-conjecture-in-characteristic-ze/#step-pm-095-formalize"
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Two-Dim
 ### Unlocks
 
 - [[programs/two-dimensional-jacobian-conjecture-in-characteristic-ze/pm-095-frontier|Map barriers, subcases & attack frontier for Two-Dimensional Jacobian Conjecture in Characteristic Zero]]
+- [[programs/two-dimensional-jacobian-conjecture-in-characteristic-ze/frt_a1491189a6b6|Push the frontier: Two-Dimensional Jacobian Conjecture in Characteristic Zero]]
 
 <!-- agihome:end -->
 

@@ -27,6 +27,8 @@ Let k be a field of characteristic zero and let F:k^2 -> k^2 be a polynomial map
 
 - [[programs/two-dimensional-jacobian-conjecture-in-characteristic-ze/pm-095-formalize|Formalize Two-Dimensional Jacobian Conjecture in Characteristic Zero in Lean 4]] `verified` · w20
 - [[programs/two-dimensional-jacobian-conjecture-in-characteristic-ze/pm-095-frontier|Map barriers, subcases & attack frontier for Two-Dimensional Jacobian Conjecture in Characteristic Zero]] `verified` · w30
+- [[programs/two-dimensional-jacobian-conjecture-in-characteristic-ze/frt_a1491189a6b6|Push the frontier: Two-Dimensional Jacobian Conjecture in Characteristic Zero]] `verified` · w60
+- [[programs/two-dimensional-jacobian-conjecture-in-characteristic-ze/task_560d6de0b5f26b3f|Handle a quadratic-in-y component with constant leading coefficient]] `verified` · w10
 
 <!-- agihome:end -->
 
